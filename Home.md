@@ -3,7 +3,7 @@
 
 ## Javascript
 
-- [Performance](./javascript/performance)
+- [Performance](./javascript-performance)
 
 
 
