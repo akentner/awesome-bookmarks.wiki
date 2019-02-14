@@ -6,7 +6,9 @@
 
 ## Javascript
 
-- [Performance](./javascript-performance)
+### Performance
+- https://hackernoon.com/3-javascript-performance-mistakes-you-should-stop-doing-ebf84b9de951
+
 
 
 
